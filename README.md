@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# Stat4IT: Bilişim Teknolojileri için İstatistiksel Mühendislik Manifestosu
 
 ![Stat4IT Banner](assets/stat4it_banner.png)
